@@ -1,4 +1,5 @@
 **# Welcome to the UT_Webpage wiki!**
+
 Eesmärk on luua 30-sekundi mäng
 
 Reeglid:
@@ -10,6 +11,9 @@ Keele vahetuse võimlaus
 List pakutud vastustest
 API-ga databaseide tõmbamine
 Nutitelefoni tugi
+
+Kasutatud API-d:
+https://restcountries.eu/
 
 
 
