@@ -1,19 +1,20 @@
-**# Welcome to the UT_Webpage wiki!**
+Meie veebilehe eesmärk on tutvustada meie sõprusringkonna poolt loodud 30-sekundi mängu. Veebileht sisaldab mängu ennast , selle reegleid, teemasid, mida mängus kasutada, erinevaid õpetusi, funktsioone ja nippe. 
 
-Eesmärk on luua 30-sekundi mäng
+Tiimiliikmed on Andre Ahuna, Krister Looga ja Elisabeth Raidma. 
 
-Reeglid:
+Tiimisisene ülesannete jaotus:
+
+Millised raskused esinesid? Mida õppisite?
+* Esimene suurim raskus oli tiimi kokkusaamine
 
 
-Features:
-Keele vahetuse võimlaus
-30 sekundi timer
+Funktsioonid:
+Keele vahetuse võimalus
+30-sekundi taimer
 List pakutud vastustest
-API-ga databaseide tõmbamine
+API-ga databaaside tõmbamine
 Nutitelefoni tugi
 
 Kasutatud API-d:
 https://restcountries.eu/
-
-
 
