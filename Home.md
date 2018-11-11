@@ -3,17 +3,20 @@ Meie veebilehe eesmärk on tutvustada meie sõprusringkonna poolt loodud 30-seku
 Tiimiliikmed on Andre Ahuna, Krister Looga ja Elisabeth Raidma. 
 
 Tiimisisene ülesannete jaotus:
+* Elisabeth - HTML, CSS
+* Krister - 
+* Andre
 
 Millised raskused esinesid? Mida õppisite?
 * Esimene suurim raskus oli tiimi kokkusaamine
 
 
 Funktsioonid:
-Keele vahetuse võimalus
-30-sekundi taimer
-List pakutud vastustest
-API-ga databaaside tõmbamine
-Nutitelefoni tugi
+* Keele vahetuse võimalus
+* 30-sekundi taimer
+* List pakutud vastustest
+* API-ga databaaside tõmbamine
+* Nutitelefoni tugi
 
 Kasutatud API-d:
 https://restcountries.eu/
