@@ -4,8 +4,8 @@ Tiimiliikmed on Andre Ahuna, Krister Looga ja Elisabeth Raidma.
 
 Tiimisisene ülesannete jaotus:
 * Elisabeth - HTML, CSS
-* Krister - 
-* Andre
+* Krister - JAVASCRIPT
+* Andre - JAVASCRIPT
 
 Millised raskused esinesid? Mida õppisite?
 * Esimene suurim raskus oli tiimi kokkusaamine
