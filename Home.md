@@ -12,7 +12,6 @@ Millised raskused esinesid? Mida õppisite?
 
 
 Funktsioonid:
-* Keele vahetuse võimalus
 * 30-sekundi taimer
 * List pakutud vastustest
 * API-ga databaaside tõmbamine
