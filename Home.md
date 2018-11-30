@@ -9,6 +9,7 @@ Tiimisisene ülesannete jaotus:
 
 Millised raskused esinesid? Mida õppisite?
 * Esimene suurim raskus oli tiimi kokkusaamine
+* Githubi branchid ja mergimine
 
 
 Funktsioonid:
